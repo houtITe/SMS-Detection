@@ -1,0 +1,35 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Generated model artifacts and reports (keep .gitkeep)
+models/*.joblib
+models/*.pkl
+reports/*.png
+reports/*.json
+
+# Local datasets (keep .gitkeep)
+data/*.csv
+data/*.tsv
+data/*.txt

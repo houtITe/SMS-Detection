@@ -1,0 +1,51 @@
+{
+    "evaluation_type": "final_test_comparison",
+    "model": "Balanced Logistic Regression",
+    "model_artifact": "models/spam_pipeline_logistic_regression_balanced.joblib",
+    "accuracy": 0.9748549323017408,
+    "precision": 0.9133858267716536,
+    "recall": 0.8854961832061069,
+    "f1_score": 0.8992248062015504,
+    "average_precision_pr_auc": 0.950082331400179,
+    "confusion_matrix": [
+        [
+            892,
+            11
+        ],
+        [
+            15,
+            116
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "ham",
+        "spam"
+    ],
+    "classification_report": {
+        "ham": {
+            "precision": 0.9834619625137817,
+            "recall": 0.9878183831672204,
+            "f1-score": 0.9856353591160221,
+            "support": 903.0
+        },
+        "spam": {
+            "precision": 0.9133858267716536,
+            "recall": 0.8854961832061069,
+            "f1-score": 0.8992248062015504,
+            "support": 131.0
+        },
+        "accuracy": 0.9748549323017408,
+        "macro avg": {
+            "precision": 0.9484238946427177,
+            "recall": 0.9366572831866636,
+            "f1-score": 0.9424300826587863,
+            "support": 1034.0
+        },
+        "weighted avg": {
+            "precision": 0.9745838447360072,
+            "recall": 0.9748549323017408,
+            "f1-score": 0.9746877939015194,
+            "support": 1034.0
+        }
+    }
+}
