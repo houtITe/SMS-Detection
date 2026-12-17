@@ -33,3 +33,7 @@ reports/*.json
 data/*.csv
 data/*.tsv
 data/*.txt
+
+data/
+experiments/
+reports/test_data.csv
