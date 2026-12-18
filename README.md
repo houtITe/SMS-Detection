@@ -1,5 +1,7 @@
-# SPAMGUARD AI: SMS Spam Detection
+SMS Spam Detection Using Machine Learning
 
+🌐 Live Demo: https://sms-detection.onrender.com/
+# SPAMGUARD AI: SMS Spam Detection
 SPAMGUARD AI is an educational machine-learning and Flask web application that classifies short SMS text as `spam` or `ham`. The application loads a saved, project-trained TF-IDF plus balanced Logistic Regression pipeline and exposes both a dashboard and JSON API.
 
 This is an academic prototype, not a production filtering service. The model was trained using the supplied labeled dataset; it is not a third-party or pre-trained model.
